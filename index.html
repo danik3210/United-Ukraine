@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NGO United Ukraine</title>
+    <meta
+      name="description"
+      content="NGO United Ukraine supports Ukrainian innovation through international collaboration, sustainable technologies and social impact."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="NGO United Ukraine">
+        <img src="assets/logos/united ukraine.png" alt="NGO United Ukraine logo" />
+        <span data-i18n="brand">ГО Єдина Україна</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#home" data-i18n="nav.home">Головна</a>
+        <a href="#projects" data-i18n="nav.projects">Проєкти</a>
+        <a href="#partners" data-i18n="nav.partners">Партнери</a>
+        <a href="#contacts" data-i18n="nav.contacts">Контакти</a>
+      </nav>
+
+      <div class="language-switch" aria-label="Language switcher">
+        <button class="active" type="button" data-lang="uk">UA</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero.eyebrow">International innovation NGO</p>
+          <h1 data-i18n="hero.title">Розвиваємо українські інновації через міжнародне партнерство</h1>
+          <p class="lead" data-i18n="hero.subtitle">
+            ГО «Єдина Україна» об’єднує українських інноваторів, британських партнерів,
+            університети, бізнес і громади для розвитку сучасних технологій.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects" data-i18n="hero.projects">Наші проєкти</a>
+            <a class="button secondary" href="#contacts" data-i18n="hero.partner">Стати партнером</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img src="assets/hero-innovation.png" alt="" />
+        </div>
+      </section>
+
+      <section class="section two-column" id="about">
+        <div>
+          <p class="section-kicker" data-i18n="about.kicker">About NGO</p>
+          <h2 data-i18n="about.title">Інновації для сильнішої України</h2>
+        </div>
+        <div class="rich-text">
+          <p data-i18n="about.p1"></p>
+          <p data-i18n="about.p2"></p>
+        </div>
+      </section>
+
+      <section class="section tinted two-column">
+        <div>
+          <p class="section-kicker" data-i18n="mission.kicker">Mission</p>
+          <h2 data-i18n="mission.title">Інновації з суспільним впливом</h2>
+        </div>
+        <div class="rich-text">
+          <p data-i18n="mission.p1"></p>
+          <p data-i18n="mission.p2"></p>
+          <p data-i18n="mission.p3"></p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <p class="section-kicker" data-i18n="focus.kicker">Focus Areas</p>
+          <h2 data-i18n="focus.title">Напрями діяльності</h2>
+        </div>
+        <div class="grid focus-grid" id="focusGrid"></div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-heading wide">
+          <p class="section-kicker" data-i18n="projects.kicker">Projects</p>
+          <h2 data-i18n="projects.title">Проєкти</h2>
+          <p data-i18n="projects.intro"></p>
+        </div>
+        <div class="project-list" id="projectList"></div>
+        <article class="future-projects">
+          <h3 data-i18n="future.title">Майбутні проєкти</h3>
+          <p data-i18n="future.text"></p>
+        </article>
+      </section>
+
+      <section class="section tinted">
+        <div class="section-heading">
+          <p class="section-kicker" data-i18n="impact.kicker">Our Impact</p>
+          <h2 data-i18n="impact.title">Наш вплив</h2>
+        </div>
+        <div class="grid impact-grid" id="impactGrid"></div>
+      </section>
+
+      <section class="section" id="partners">
+        <div class="section-heading wide">
+          <p class="section-kicker" data-i18n="partners.kicker">Partners</p>
+          <h2 data-i18n="partners.title">Разом створюємо інновації</h2>
+          <p data-i18n="partners.intro"></p>
+        </div>
+        <div class="partner-groups" id="partnerGroups"></div>
+        <div class="collaboration">
+          <h3 data-i18n="collab.title">Співпраця</h3>
+          <p data-i18n="collab.text"></p>
+        </div>
+      </section>
+
+      <section class="cta">
+        <h2 data-i18n="cta.title">Будуймо майбутнє разом</h2>
+        <p data-i18n="cta.text"></p>
+        <a class="button primary" href="#contacts" data-i18n="cta.button">Стати партнером</a>
+      </section>
+
+      <section class="section contacts" id="contacts">
+        <div class="contact-copy">
+          <p class="section-kicker" data-i18n="contacts.kicker">Contacts</p>
+          <h2 data-i18n="contacts.title">Зв’яжімося</h2>
+          <p data-i18n="contacts.intro"></p>
+          <dl class="details">
+            <div>
+              <dt data-i18n="contacts.addressLabel">Адреса</dt>
+              <dd data-i18n="contacts.address"></dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:unity.eu.ngo@gmail.com">unity.eu.ngo@gmail.com</a></dd>
+            </div>
+            <div>
+              <dt data-i18n="contacts.phoneLabel">Телефон</dt>
+              <dd data-i18n="contacts.toBeAdded">(Буде додано)</dd>
+            </div>
+            <div>
+              <dt data-i18n="contacts.registrationLabel">Реєстраційні дані</dt>
+              <dd data-i18n="contacts.registration"></dd>
+            </div>
+            <div>
+              <dt data-i18n="contacts.nonprofitLabel">Статус</dt>
+              <dd data-i18n="contacts.nonprofit"></dd>
+            </div>
+            <div>
+              <dt data-i18n="contacts.directorLabel">Керівник</dt>
+              <dd data-i18n="contacts.director"></dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <img src="assets/logos/united ukraine.png" alt="NGO United Ukraine logo" />
+        <h2 data-i18n="footer.name">ГО Єдина Україна</h2>
+        <p data-i18n="footer.tagline">Розвиваємо українські інновації через міжнародне партнерство</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <a href="#home" data-i18n="nav.home">Головна</a>
+        <a href="#projects" data-i18n="nav.projects">Проєкти</a>
+        <a href="#partners" data-i18n="nav.partners">Партнери</a>
+        <a href="#contacts" data-i18n="nav.contacts">Контакти</a>
+      </nav>
+      <p class="legal">© 2026 NGO United Ukraine. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
